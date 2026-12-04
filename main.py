@@ -1,4 +1,4 @@
-# Carnet de Contacts - Branche main
+# Carnet de Contacts - Conflit resolu sur main
 
 
 def afficher_contact(index: int, contact: dict) -> None:
