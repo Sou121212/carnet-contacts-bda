@@ -68,7 +68,7 @@ def menu() -> None:
         elif choix == "5":
             nom_cible = input("Nom exact du contact à supprimer : ").strip()
             if carnet.supprimer_contact(nom_cible):
-                print("Contact supprimé.")
+                print("Contact supprimé avec succès.")
             else:
                 print("Contact introuvable.")
 
