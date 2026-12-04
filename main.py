@@ -1,4 +1,4 @@
-from contacts import CarnetContacts
+# Carnet de Contacts - Branche fix
 
 
 def afficher_contact(index: int, contact: dict) -> None:
