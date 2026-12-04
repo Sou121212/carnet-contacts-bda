@@ -46,7 +46,7 @@ def menu() -> None:
             terme = input("Rechercher (nom, tél, email, catégorie) : ").strip()
             resultats = carnet.rechercher_contacts(terme)
             if not resultats:
-                print("Aucun résultat trouvé.")
+                print("Aucun contact ne correspond à votre recherche.")
             else:
                 print(f"\n--- {len(resultats)} résultat(s) ---")
                 for i, c in enumerate(resultats, start=1):
