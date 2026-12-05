@@ -1,4 +1,4 @@
-from contacts import CarnetContacts
+# Carnet de Contacts - Conflit resolu sur main
 
 
 def afficher_contact(index: int, contact: dict) -> None:
@@ -68,7 +68,7 @@ def menu() -> None:
         elif choix == "5":
             nom_cible = input("Nom exact du contact à supprimer : ").strip()
             if carnet.supprimer_contact(nom_cible):
-                print("Contact supprimé avec succès.")
+                print("Contact supprimé avec succès.avec succès.")
             else:
                 print("Contact introuvable.")
 

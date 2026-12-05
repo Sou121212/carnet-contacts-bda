@@ -19,4 +19,7 @@ python main.py
 - [x] Un conflit provoque et resolu
 - [x] Fichier .gitignore et README.md complets
 - [x] Rapport PDF court avec lien et contribution de chacun
+feat/edition-suppression
 - Confirmation securisee avant suppression
+- Filtrage rapide par categorie
+ main
