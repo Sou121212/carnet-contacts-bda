@@ -19,3 +19,4 @@ python main.py
 - [x] Un conflit provoque et resolu
 - [x] Fichier .gitignore et README.md complets
 - [x] Rapport PDF court avec lien et contribution de chacun
+- Filtrage rapide par categorie
